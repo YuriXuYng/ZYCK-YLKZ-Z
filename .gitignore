@@ -1,0 +1,27 @@
+# Keil 编译临时文件
+*.o
+*.d
+*.crf
+*.lnp
+*.htm
+*.dep
+*.build_log.htm
+MDK-ARM/Debug/
+MDK-ARM/Release/
+MDK-ARM/Objects/
+MDK-ARM/Listings/
+
+# 固件二进制（可选：正式发布通过Release附件上传，不提交到代码库）
+*.bin
+*.hex
+
+# STM32CubeIDE 临时文件
+.settings/
+.project
+.cproject
+Debug/
+Release/
+
+# 系统文件
+.DS_Store
+Thumbs.db
